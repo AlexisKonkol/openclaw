@@ -1,0 +1,2 @@
+# openclaw
+Local Agent 
